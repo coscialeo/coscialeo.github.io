@@ -5,7 +5,7 @@ Welcome to my humble repository of notes and slides on various topics in physics
 ---
 
 ### Notes
-
+* Notes on **Mathematical Methods for Physics**: [Download notes (PDF)](https://www.youtube.com/shorts/Ay8lynMZ4mE)
 
 ---
 
