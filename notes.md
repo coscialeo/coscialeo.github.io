@@ -7,7 +7,6 @@ Welcome to my humble repository of notes and slides on various topics in physics
 ### Notes
 
 
-
 ---
 
 ### Slides
